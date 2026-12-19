@@ -3,19 +3,20 @@
 *{box-sizing:border-box}body{background:#10151f;color:#eff4fa;font:16px/1.6 system-ui;margin:0 auto;padding:5vh 5%;max-width:1120px}b,em{color:#71eed1;font:600 14px monospace;letter-spacing:2px}h1{font-size:clamp(28px,5vw,48px);margin:10px 0}p,small{color:#afbdd2;margin:6px 0}nav{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0}input,select{background:#1c2637;color:white;border:1px solid #40506a;padding:12px;border-radius:9px;font:inherit;min-width:0}input{flex:1 1 200px}article{display:grid;grid-template-columns:44px 1fr auto;gap:12px;padding:20px 8px;border-top:1px solid #344055;align-items:baseline}a{color:#95caff;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}article a{font-size:19px;font-weight:650;color:white}strong{color:#ffd38a;white-space:nowrap}footer{margin:24px 0} @media(max-width:600px){article{grid-template-columns:1fr auto}section{grid-row:2;grid-column:1/-1}}
 </style>
 <b>GITHUB / DAILY 10</b><h1>GitHub 開發熱點</h1><p>全球日榜原始排名 · ★ 為 GitHub 顯示的當日新增星數</p>
-<nav><select aria-label="快照日期" id="day"></select><select aria-label="分類" id="cat"><option value="">全部分類</option></select><input id="query" placeholder="搜尋專案、用途或技術" aria-label="搜尋"></nav>
-<small id="note" aria-live="polite">載入中…</small><main></main><footer><a href="https://github.com/trending">GitHub Trending ↗</a>　<a href="history.json">歷史資料 JSON</a></footer>
+<nav><select id="mode" aria-label="檢視"><option>今日 Top 10</option><option>全部專案</option></select><select id="cat" aria-label="分類"><option value="">全部分類</option></select><input type="search" placeholder="搜尋名稱、用途、技術…" aria-label="搜尋"><select id="sort" aria-label="排序"><option>排名／最近上榜</option><option>上榜次數</option><option>最佳排名</option><option>最近日增星數</option></select></nav>
+<small aria-live="polite">讀取中…</small><main></main><footer><a href="https://github.com/trending">GitHub Trending ↗</a>　<a href="history.json">專案總表 JSON</a></footer>
 <script>
-const $=x=>document.querySelector(x),day=$('#day'),cat=$('#cat'),q=$('#query'),main=$('main'),note=$('#note');
+const $=x=>document.querySelector(x),mode=$('#mode'),cat=$('#cat'),sort=$('#sort'),q=$('input'),main=$('main'),note=$('small');
 function add(root,tag,value){let el=document.createElement(tag);el.textContent=value;root.append(el);return el}
-fetch('history.json',{cache:'no-store'}).then(r=>r.json()).then(data=>{
-let days=Object.keys(data).sort().reverse();days.forEach(d=>day.add(new Option(d,d)));
-let all=Object.values(data).flat();new Set(all.map(r=>r[2])).forEach(c=>cat.add(new Option(c,c)));
-function render(){main.replaceChildren();data[day.value].forEach((row,i)=>{
-let [repo,gain,c,tech,why]=row;if((cat.value&&cat.value!==c)||!row.join(' ').toLowerCase().includes(q.value.trim().toLowerCase()))return;
-let a=add(main,'article','');add(a,'em',String(i+1).padStart(2,'0'));let s=add(a,'section','');let link=add(s,'a',repo);link.href='https://github.com/'+repo.split('/').map(encodeURIComponent).join('/');
-add(s,'p',tech+'｜'+why);add(s,'small',c+' · 累計上榜 '+all.filter(r=>r[0].toLowerCase()===repo.toLowerCase()).length+' 天');add(a,'strong',gain===null?'無數據':'+'+gain.toLocaleString()+' ★')});
-note.textContent='已收錄 '+days.length+' 天 · '+new Set(all.map(r=>r[0].toLowerCase())).size+' 個專案 ｜ 本日符合 '+main.childElementCount+' 項'}
-day.onchange=cat.onchange=q.oninput=render;render()
+fetch('history.json',{cache:'no-store'}).then(r=>r.json()).then(({updated,projects})=>{
+new Set(projects.map(r=>r.category)).forEach(c=>cat.add(new Option(c,c)));
+function render(){main.replaceChildren();let all=mode.selectedIndex===1;
+let list=projects.filter(r=>(all||r.last===updated)&&(!cat.value||r.category===cat.value)&&[r.repo,r.category,r.tech,r.why].join(' ').toLowerCase().includes(q.value.trim().toLowerCase()));
+list.sort((a,b)=>[0,b.count-a.count,a.best-b.best,(b.stars??-1)-(a.stars??-1)][sort.selectedIndex]||b.last.localeCompare(a.last)||a.rank-b.rank);
+for(let r of list){
+let a=add(main,'article','');add(a,'em','#'+r.rank);let s=add(a,'section','');let link=add(s,'a',r.repo);link.href='https://github.com/'+r.repo.split('/').map(encodeURIComponent).join('/');
+add(s,'p',r.tech+'｜'+r.why);add(s,'small',r.category+' · 上榜 '+r.count+' 天 · 最佳 #'+r.best+' · 首次 '+r.first+' · 最近 '+r.last);add(a,'strong',r.stars===null?'—':'+'+r.stars.toLocaleString()+' ★')}
+note.textContent=updated+' 更新 · 已收錄 '+projects.length+' 個不重複專案 ｜ 符合 '+list.length+' 項'+(all?' · 排名與增星為各自最近上榜時的數值':'')}
+mode.onchange=cat.onchange=sort.onchange=q.oninput=render;render()
 }).catch(()=>note.textContent='資料讀取失敗，請稍後重新整理。')
 </script></html>
