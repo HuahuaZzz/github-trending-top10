@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "source": "https://github.com/trending",
   "projects": [
     {
@@ -16,14 +16,14 @@
     },
     {
       "repo": "Leonxlnx/cinetic",
-      "stars": 1319,
+      "stars": 1369,
       "category": "AI 工具",
       "tech": "TypeScript、動態設計",
       "why": "把發表影片的腳本、動畫和配樂節奏寫成可修改的程式。",
       "first": "2026-12-19",
-      "last": "2026-12-20",
-      "count": 2,
-      "rank": 2,
+      "last": "2026-12-21",
+      "count": 3,
+      "rank": 3,
       "best": 2
     },
     {
@@ -112,51 +112,51 @@
     },
     {
       "repo": "fastrepl/anarlog",
-      "stars": 598,
+      "stars": 533,
       "category": "辦公",
       "tech": "Rust、GPUI、SQLite 會議筆記",
       "why": "不用額外機器人加入會議，支援本機轉錄與筆記保存。",
       "first": "2026-12-19",
-      "last": "2026-12-20",
-      "count": 2,
-      "rank": 7,
+      "last": "2026-12-21",
+      "count": 3,
+      "rank": 10,
       "best": 7
     },
     {
       "repo": "google/GNM",
       "first": "2026-12-20",
-      "count": 1,
+      "count": 2,
       "best": 1,
-      "stars": 329,
+      "stars": 1240,
       "category": "AI 工具",
       "tech": "Python、3D 參數化人體模型",
       "why": "從頭部模型出發，讓不同視覺研究共用一套可調參數的三維表示。",
-      "last": "2026-12-20",
+      "last": "2026-12-21",
       "rank": 1
     },
     {
       "repo": "sickn33/agentic-awesome-skills",
       "first": "2026-12-20",
-      "count": 1,
+      "count": 2,
       "best": 3,
-      "stars": 83,
+      "stars": 613,
       "category": "開發工具",
       "tech": "Python、CLI、MCP 技能目錄",
       "why": "從數千個技能中在本機查找並預覽選用計畫，讓多種開發助手共用流程。",
-      "last": "2026-12-20",
-      "rank": 3
+      "last": "2026-12-21",
+      "rank": 7
     },
     {
       "repo": "HiveForensics-AI/knolo-core",
       "first": "2026-12-20",
-      "count": 1,
-      "best": 4,
-      "stars": 12,
+      "count": 2,
+      "best": 2,
+      "stars": 327,
       "category": "基礎設施",
       "tech": "JavaScript、MCP 知識封裝",
       "why": "用摘要值固定知識版本，可追溯 Agent 採用的資料，不必另架向量資料庫。",
-      "last": "2026-12-20",
-      "rank": 4
+      "last": "2026-12-21",
+      "rank": 2
     },
     {
       "repo": "NVIDIA/physicsnemo",
@@ -173,14 +173,14 @@
     {
       "repo": "antirez/ds4",
       "first": "2026-12-20",
-      "count": 1,
-      "best": 9,
-      "stars": 95,
+      "count": 2,
+      "best": 6,
+      "stars": 202,
       "category": "AI 工具",
       "tech": "C、DeepSeek 4 本機推論",
       "why": "同一專案涵蓋 Metal、CUDA 和 ROCm，可比較不同硬體的推論表現。",
-      "last": "2026-12-20",
-      "rank": 9
+      "last": "2026-12-21",
+      "rank": 6
     },
     {
       "repo": "0x4m4/hexstrike-ai",
@@ -193,6 +193,54 @@
       "why": "將多種資安工具整合至同一介面，值得關注權限隔離與操作稽核。",
       "last": "2026-12-20",
       "rank": 10
+    },
+    {
+      "repo": "ag-ui-protocol/ag-ui",
+      "category": "前端",
+      "tech": "TypeScript；Agent 與前端互動協定",
+      "why": "用統一事件傳送串流回覆、工具狀態與人工核准請求，前端不必逐一適配各框架。",
+      "first": "2026-12-21",
+      "count": 1,
+      "best": 4,
+      "stars": 57,
+      "last": "2026-12-21",
+      "rank": 4
+    },
+    {
+      "repo": "1jehuang/jcode",
+      "category": "開發工具",
+      "tech": "Rust；多代理程式開發環境",
+      "why": "同一程式庫可開多個工作階段，由主代理分派任務、協調訊息與追蹤完成狀態。",
+      "first": "2026-12-21",
+      "count": 1,
+      "best": 5,
+      "stars": 180,
+      "last": "2026-12-21",
+      "rank": 5
+    },
+    {
+      "repo": "google-research/harness2",
+      "category": "AI 工具",
+      "tech": "Python；代理執行流程最佳化",
+      "why": "固定模型權重，在同一任務比較不同提示與工具配置的執行結果，再組合改進方案。",
+      "first": "2026-12-21",
+      "count": 1,
+      "best": 8,
+      "stars": 352,
+      "last": "2026-12-21",
+      "rank": 8
+    },
+    {
+      "repo": "SnailSploit/Claude-Red",
+      "category": "資安",
+      "tech": "Python；攻防研究技能庫",
+      "why": "將資安研究方法整理成獨立技能檔，方便審查能力範圍、授權與隔離需求。",
+      "first": "2026-12-21",
+      "count": 1,
+      "best": 9,
+      "stars": 188,
+      "last": "2026-12-21",
+      "rank": 9
     }
   ]
 }
