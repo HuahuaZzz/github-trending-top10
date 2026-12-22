@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "source": "https://github.com/trending",
   "projects": [
     {
@@ -16,15 +16,15 @@
     },
     {
       "repo": "Leonxlnx/cinetic",
-      "stars": 1369,
+      "stars": 1926,
       "category": "AI 工具",
       "tech": "TypeScript、動態設計",
       "why": "把發表影片的腳本、動畫和配樂節奏寫成可修改的程式。",
       "first": "2026-12-19",
-      "last": "2026-12-21",
-      "count": 3,
-      "rank": 3,
-      "best": 2
+      "last": "2026-12-22",
+      "count": 4,
+      "rank": 1,
+      "best": 1
     },
     {
       "repo": "openai/plugins",
@@ -112,27 +112,27 @@
     },
     {
       "repo": "fastrepl/anarlog",
-      "stars": 533,
+      "stars": 793,
       "category": "辦公",
       "tech": "Rust、GPUI、SQLite 會議筆記",
       "why": "不用額外機器人加入會議，支援本機轉錄與筆記保存。",
       "first": "2026-12-19",
-      "last": "2026-12-21",
-      "count": 3,
-      "rank": 10,
-      "best": 7
+      "last": "2026-12-22",
+      "count": 4,
+      "rank": 5,
+      "best": 5
     },
     {
       "repo": "google/GNM",
       "first": "2026-12-20",
-      "count": 2,
+      "count": 3,
       "best": 1,
-      "stars": 1240,
+      "stars": 1839,
       "category": "AI 工具",
       "tech": "Python、3D 參數化人體模型",
       "why": "從頭部模型出發，讓不同視覺研究共用一套可調參數的三維表示。",
-      "last": "2026-12-21",
-      "rank": 1
+      "last": "2026-12-22",
+      "rank": 2
     },
     {
       "repo": "sickn33/agentic-awesome-skills",
@@ -212,11 +212,11 @@
       "tech": "Rust；多代理程式開發環境",
       "why": "同一程式庫可開多個工作階段，由主代理分派任務、協調訊息與追蹤完成狀態。",
       "first": "2026-12-21",
-      "count": 1,
+      "count": 2,
       "best": 5,
-      "stars": 180,
-      "last": "2026-12-21",
-      "rank": 5
+      "stars": 442,
+      "last": "2026-12-22",
+      "rank": 10
     },
     {
       "repo": "google-research/harness2",
@@ -240,6 +240,78 @@
       "best": 9,
       "stars": 188,
       "last": "2026-12-21",
+      "rank": 9
+    },
+    {
+      "repo": "openhackai/OpenHack",
+      "category": "資安",
+      "tech": "TypeScript；授權安全評估框架",
+      "why": "將初步發現與證據複核分開，方便團隊判斷哪些問題值得優先處理。",
+      "first": "2026-12-22",
+      "count": 1,
+      "best": 3,
+      "stars": 1134,
+      "last": "2026-12-22",
+      "rank": 3
+    },
+    {
+      "repo": "debpalash/VoiceStudio",
+      "category": "AI 工具",
+      "tech": "Python；本機語音製作",
+      "why": "把轉錄、配音、聽寫與有聲書製作整合在同一套介面，可在自有硬體處理素材。",
+      "first": "2026-12-22",
+      "count": 1,
+      "best": 4,
+      "stars": 1640,
+      "last": "2026-12-22",
+      "rank": 4
+    },
+    {
+      "repo": "HKUDS/Vibe-Trading",
+      "category": "AI 工具",
+      "tech": "Python；量化研究與策略回測",
+      "why": "讓多個代理協作研究交易假設，再用歷史資料檢驗策略表現。",
+      "first": "2026-12-22",
+      "count": 1,
+      "best": 6,
+      "stars": 311,
+      "last": "2026-12-22",
+      "rank": 6
+    },
+    {
+      "repo": "NVIDIA/garak",
+      "category": "資安",
+      "tech": "Python；大型語言模型安全評測",
+      "why": "以一致的測試與判定方法比較不同模型版本的安全表現，方便追蹤退步項目。",
+      "first": "2026-12-22",
+      "count": 1,
+      "best": 7,
+      "stars": 678,
+      "last": "2026-12-22",
+      "rank": 7
+    },
+    {
+      "repo": "scenario-labs/skills",
+      "category": "開發工具",
+      "tech": "Python、MCP；影音與三維素材製作",
+      "why": "把模型選擇、成本預估與風格一致性檢查整合進素材製作，並涵蓋 Unity 與 Blender。",
+      "first": "2026-12-22",
+      "count": 1,
+      "best": 8,
+      "stars": 115,
+      "last": "2026-12-22",
+      "rank": 8
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "category": "開發工具",
+      "tech": "JavaScript；跨代理開發流程",
+      "why": "把技能、記憶與安全規則帶到不同程式開發助手，減少切換工具時重建設定的工作。",
+      "first": "2026-12-22",
+      "count": 1,
+      "best": 9,
+      "stars": 616,
+      "last": "2026-12-22",
       "rank": 9
     }
   ]
