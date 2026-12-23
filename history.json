@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "source": "https://github.com/trending",
   "projects": [
     {
@@ -125,13 +125,13 @@
     {
       "repo": "google/GNM",
       "first": "2026-12-20",
-      "count": 3,
+      "count": 4,
       "best": 1,
-      "stars": 1839,
+      "stars": 2300,
       "category": "AI 工具",
       "tech": "Python、3D 參數化人體模型",
       "why": "從頭部模型出發，讓不同視覺研究共用一套可調參數的三維表示。",
-      "last": "2026-12-22",
+      "last": "2026-12-23",
       "rank": 2
     },
     {
@@ -224,10 +224,10 @@
       "tech": "Python；代理執行流程最佳化",
       "why": "固定模型權重，在同一任務比較不同提示與工具配置的執行結果，再組合改進方案。",
       "first": "2026-12-21",
-      "count": 1,
+      "count": 2,
       "best": 8,
-      "stars": 352,
-      "last": "2026-12-21",
+      "stars": 516,
+      "last": "2026-12-23",
       "rank": 8
     },
     {
@@ -248,11 +248,11 @@
       "tech": "TypeScript；授權安全評估框架",
       "why": "將初步發現與證據複核分開，方便團隊判斷哪些問題值得優先處理。",
       "first": "2026-12-22",
-      "count": 1,
+      "count": 2,
       "best": 3,
-      "stars": 1134,
-      "last": "2026-12-22",
-      "rank": 3
+      "stars": 1088,
+      "last": "2026-12-23",
+      "rank": 10
     },
     {
       "repo": "debpalash/VoiceStudio",
@@ -272,10 +272,10 @@
       "tech": "Python；量化研究與策略回測",
       "why": "讓多個代理協作研究交易假設，再用歷史資料檢驗策略表現。",
       "first": "2026-12-22",
-      "count": 1,
+      "count": 2,
       "best": 6,
-      "stars": 311,
-      "last": "2026-12-22",
+      "stars": 829,
+      "last": "2026-12-23",
       "rank": 6
     },
     {
@@ -284,10 +284,10 @@
       "tech": "Python；大型語言模型安全評測",
       "why": "以一致的測試與判定方法比較不同模型版本的安全表現，方便追蹤退步項目。",
       "first": "2026-12-22",
-      "count": 1,
+      "count": 2,
       "best": 7,
-      "stars": 678,
-      "last": "2026-12-22",
+      "stars": 1024,
+      "last": "2026-12-23",
       "rank": 7
     },
     {
@@ -312,6 +312,66 @@
       "best": 9,
       "stars": 616,
       "last": "2026-12-22",
+      "rank": 9
+    },
+    {
+      "repo": "NVIDIA/NOCA",
+      "category": "AI 工具",
+      "tech": "Python；桌面、瀏覽器與終端自動化",
+      "why": "在隔離機器上比較不同規劃與執行模型，並檢查工具核准、操作紀錄及任務成果。",
+      "first": "2026-12-23",
+      "count": 1,
+      "best": 1,
+      "stars": 2494,
+      "last": "2026-12-23",
+      "rank": 1
+    },
+    {
+      "repo": "deepseek-ai/3FS",
+      "category": "基礎設施",
+      "tech": "C++；分散式檔案系統",
+      "why": "結合固態硬碟與 RDMA 網路，讓多台訓練與推論節點共享高速儲存。",
+      "first": "2026-12-23",
+      "count": 1,
+      "best": 3,
+      "stars": 568,
+      "last": "2026-12-23",
+      "rank": 3
+    },
+    {
+      "repo": "kalil0321/reverse-api-engineer",
+      "category": "開發工具",
+      "tech": "Python；具型別的 API 用戶端",
+      "why": "將獲授權網站的介面整理為有型別的用戶端，方便不同開發助手共用資料結構。",
+      "first": "2026-12-23",
+      "count": 1,
+      "best": 4,
+      "stars": 457,
+      "last": "2026-12-23",
+      "rank": 4
+    },
+    {
+      "repo": "google/skills",
+      "category": "開發工具",
+      "tech": "Python；Google 產品與雲端技能庫",
+      "why": "可針對專案挑選所需技能，讓多種開發助手沿用同一套產品操作規範。",
+      "first": "2026-12-23",
+      "count": 1,
+      "best": 5,
+      "stars": 109,
+      "last": "2026-12-23",
+      "rank": 5
+    },
+    {
+      "repo": "alibaba/open-code-review",
+      "category": "開發工具",
+      "tech": "Go；混合式程式碼審查",
+      "why": "固定規則負責選檔與定位行號，語言模型補充跨檔案判斷，方便逐行複核。",
+      "first": "2026-12-23",
+      "count": 1,
+      "best": 9,
+      "stars": 55,
+      "last": "2026-12-23",
       "rank": 9
     }
   ]
