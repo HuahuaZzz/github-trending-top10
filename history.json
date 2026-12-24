@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "source": "https://github.com/trending",
   "projects": [
     {
@@ -373,6 +373,126 @@
       "stars": 55,
       "last": "2026-12-23",
       "rank": 9
+    },
+    {
+      "repo": "mlflow/mlflow",
+      "stars": 14,
+      "category": "AI 工具",
+      "tech": "Python；實驗追蹤與代理評測",
+      "why": "將模型參數、結果與執行軌跡放在一起，方便追查哪次變更影響品質與成本。",
+      "first": "2026-12-24",
+      "last": "2026-12-24",
+      "count": 1,
+      "rank": 1,
+      "best": 1
+    },
+    {
+      "repo": "pydantic/pydantic",
+      "stars": 32,
+      "category": "後端",
+      "tech": "Python；資料驗證",
+      "why": "用型別註記定義資料格式，匯入時即可指出缺漏或型別不符的欄位。",
+      "first": "2026-12-24",
+      "last": "2026-12-24",
+      "count": 1,
+      "rank": 2,
+      "best": 2
+    },
+    {
+      "repo": "apache/kafka",
+      "stars": 11,
+      "category": "基礎設施",
+      "tech": "Java；分散式事件串流",
+      "why": "同一批事件能供多個服務獨立讀取，處理失敗時可在保留期限內重播。",
+      "first": "2026-12-24",
+      "last": "2026-12-24",
+      "count": 1,
+      "rank": 3,
+      "best": 3
+    },
+    {
+      "repo": "solidjs/solid",
+      "stars": 1,
+      "category": "前端",
+      "tech": "TypeScript；細粒度響應式介面",
+      "why": "追蹤資料依賴，只更新受影響的畫面元素，適合數值頻繁變化的儀表板。",
+      "first": "2026-12-24",
+      "last": "2026-12-24",
+      "count": 1,
+      "rank": 4,
+      "best": 4
+    },
+    {
+      "repo": "sveltejs/svelte",
+      "stars": 18,
+      "category": "前端",
+      "tech": "JavaScript；編譯式網頁框架",
+      "why": "在建置時把元件轉為更新頁面的程式，降低手動管理畫面狀態的負擔。",
+      "first": "2026-12-24",
+      "last": "2026-12-24",
+      "count": 1,
+      "rank": 5,
+      "best": 5
+    },
+    {
+      "repo": "golang/go",
+      "stars": 45,
+      "category": "開發工具",
+      "tech": "Go；後端與命令列開發",
+      "why": "以輕量並行任務處理多筆工作，純 Go 工具可編譯為單一執行檔。",
+      "first": "2026-12-24",
+      "last": "2026-12-24",
+      "count": 1,
+      "rank": 6,
+      "best": 6
+    },
+    {
+      "repo": "dmlc/xgboost",
+      "stars": 5,
+      "category": "AI 工具",
+      "tech": "C++；梯度提升樹",
+      "why": "以表格特徵做預測，能先在單機驗證，再擴充至分散式訓練。",
+      "first": "2026-12-24",
+      "last": "2026-12-24",
+      "count": 1,
+      "rank": 7,
+      "best": 7
+    },
+    {
+      "repo": "vllm-project/vllm",
+      "stars": 55,
+      "category": "基礎設施",
+      "tech": "Python；大型語言模型推論服務",
+      "why": "以分頁管理快取並動態組合請求，讓多名使用者共享推論資源。",
+      "first": "2026-12-24",
+      "last": "2026-12-24",
+      "count": 1,
+      "rank": 8,
+      "best": 8
+    },
+    {
+      "repo": "n8n-io/n8n",
+      "stars": 137,
+      "category": "辦公",
+      "tech": "TypeScript；視覺化流程自動化",
+      "why": "可自架並串接四百多種整合服務，遇到特殊資料轉換還可插入自訂程式。",
+      "first": "2026-12-24",
+      "last": "2026-12-24",
+      "count": 1,
+      "rank": 9,
+      "best": 9
+    },
+    {
+      "repo": "electron/electron",
+      "stars": 43,
+      "category": "開發工具",
+      "tech": "C++、Chromium、Node.js；跨平台桌面應用",
+      "why": "讓既有網頁介面接上本機功能，用同一套程式支援多種桌面系統。",
+      "first": "2026-12-24",
+      "last": "2026-12-24",
+      "count": 1,
+      "rank": 10,
+      "best": 10
     }
   ]
 }
