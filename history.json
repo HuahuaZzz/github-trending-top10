@@ -566,5 +566,21 @@
       "rank": 9,
       "last": "2026-12-25"
     }
+  ],
+  "manual": [
+    {
+      "repo": "hridaya423/kelvin",
+      "category": "RF／EDA",
+      "tech": "Rust；PCB 與電路圖設計",
+      "why": "直接讀寫 KiCad 10 專案，並提供 MCP 介面供 AI 助手使用。",
+      "added": "2026-12-25"
+    },
+    {
+      "repo": "walidboulanouar/freefall",
+      "category": "AI 工具",
+      "tech": "macOS；語音與畫面操作助手",
+      "why": "用語音描述任務，結合畫面內容操作桌面，可搭配不同模型。",
+      "added": "2026-12-25"
+    }
   ]
 }
