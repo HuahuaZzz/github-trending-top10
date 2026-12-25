@@ -1,35 +1,76 @@
 <!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GitHub 開發熱點 · TOP 10</title>
 <style>
 *{box-sizing:border-box}body{color-scheme:dark;background:#0b111b;color:#edf4ff;font:16px/1.6 system-ui;margin:auto;padding:4vh 5%;max-width:1150px}header,nav,form,aside,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,footer{justify-content:space-between}b,em{color:#63e4c7;font:600 14px monospace;letter-spacing:1px}h1{font-size:clamp(27px,5vw,43px);margin:3px 0}p,small,footer{color:#afbdd2;margin:5px 0;font-size:14px}nav{margin:25px 0 12px}input,select,button{background:#162235;color:inherit;border:1px solid #32425c;padding:10px 13px;border-radius:10px;font:inherit;min-width:0}button,select{cursor:pointer;font-size:14px}button:hover,article:hover{border-color:#6db9b7}button[aria-pressed=true]{background:#193d40;color:#89ffdf;border-color:#50c6b1}nav button[aria-pressed=true]{background:#74ebcb;color:#082522;font-weight:bold}input{flex:1 1 240px}main{display:grid;gap:12px;margin:12px 0 20px}article{display:grid;grid-template-columns:38px minmax(0,1fr) auto;gap:12px;background:#111c2c;border:1px solid #243249;border-radius:14px;padding:18px;align-items:baseline}a{color:#95caff;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}article a{font-size:19px;font-weight:650;color:white}article p{font-size:16px;color:#cfdaea}strong{color:#ffd38a;white-space:nowrap}aside{margin-top:12px}aside button{padding:6px 12px}#status{display:block;margin-top:18px}#warn{color:#ffbd83}footer{border-top:1px solid #35445a;padding:18px 0} @media(max-width:650px){article{grid-template-columns:1fr auto;padding:14px;gap:5px}section{grid-row:2;grid-column:1/-1}nav{display:grid;grid-template-columns:1fr 1fr}input{flex-basis:100%}select{flex:1}form{gap:5px}form>*{padding:9px 6px}}
+details{background:#111c2c;padding:14px;border:1px solid #32425c;border-radius:14px;margin:18px 0}summary{cursor:pointer;color:#74ebcb;font-weight:bold}details form{margin:12px 0}#msg{color:#ffd38a}#snippet{width:100%;background:#09111a;color:white}details input{width:100%}
 </style>
 <header><div><b>GITHUB / DAILY 10</b><h1>GitHub 開發熱點</h1></div><b id="date"></b></header>
 <p>全球榜原始名次 · ★ 為最近上榜當天的新增星數，不是累積星數。</p>
+<details><summary>＋ 手動歸檔 GitHub 專案</summary>
+<p>貼上公開專案網址，或輸入 owner/repo。先存於此瀏覽器，不影響今日排名。請勿輸入私人資料。</p>
+<form id="save"><input id="url" aria-label="專案網址" required maxlength="500" placeholder="https://github.com/owner/repo" autocomplete="off"><select id="kind" aria-label="歸檔分類"></select><input id="memo" aria-label="用途" maxlength="180" placeholder="用途或備註（選填）"><button>存到本機</button></form>
+<p role="status" id="msg"></p><div id="publish" hidden><p>公開收錄（需寫入權限）：複製下方資料，於 GitHub 編輯器找到 "manual": [，緊接在左方括號後貼上，確認內容後提交至 gh-pages。提交前資料只在本機。</p><textarea id="snippet" readonly rows="4" aria-label="公開歸檔資料"></textarea><button id="copy">複製資料</button> <a target="_blank" rel="noopener noreferrer" href="https://github.com/HuahuaZzz/github-trending-top10/edit/gh-pages/history.json">到 GitHub 確認提交 ↗</a></div></details>
 <nav aria-label="專案清單"></nav>
-<form><input type="search" placeholder="搜尋專案、技術、用途…" aria-label="搜尋"><select id="cat" aria-label="分類"><option value="">全部分類</option></select><select id="sort" aria-label="排序"><option>最近上榜</option><option>上榜次數</option><option>最佳排名</option><option>日增星數</option><option>最新收錄</option></select><button type="reset">重設</button></form>
+<form id="filter"><input type="search" placeholder="搜尋專案、技術、用途…" aria-label="搜尋"><select id="cat" aria-label="分類"><option value="">全部分類</option></select><select id="sort" aria-label="排序"><option>最近上榜</option><option>上榜次數</option><option>最佳排名</option><option>日增星數</option><option>最新收錄</option></select><button type="reset">重設</button></form>
 <small id="status" role="status">讀取中…</small><p id="warn" role="alert"></p><main></main><button id="more" hidden>顯示更多</button>
 <footer><a href="https://github.com/trending">GitHub Trending ↗</a><a href="history.json">專案總表 JSON</a><span>收藏和待研究僅存於此瀏覽器，不會公開。</span></footer>
 <script>
-const $=x=>document.querySelector(x),cat=$('#cat'),sort=$('#sort'),q=$('input'),main=$('main'),note=$('#status'),more=$('#more');
+const $=x=>document.querySelector(x),cat=$('#cat'),sort=$('#sort'),q=$('#filter input'),main=$('main'),note=$('#status'),more=$('#more');
 function add(root,tag,value){let el=document.createElement(tag);el.textContent=value;root.append(el);return el}
-fetch('history.json',{cache:'no-store'}).then(r=>r.json()).then(({updated,projects})=>{
+fetch('history.json',{cache:'no-store'}).then(r=>r.json()).then(({updated,projects:ranked,manual=[]})=>{
 let mode=0,limit=30,key='github-trending-top10:lists:v1',marks=new Map();
 const warn=()=>$('#warn').textContent='無法使用瀏覽器儲存空間，本次變更可能無法保留。';
 try{marks=new Map(JSON.parse(localStorage.getItem(key)||'[]'))}catch{warn()}
 $('#date').textContent='資料更新 '+updated;
-new Set(projects.map(r=>r.category)).forEach(c=>cat.add(new Option(c,c)));
-const names=['最新 Top 10','全部專案','我的收藏','待研究'],tabs=names.map((n,i)=>{let btn=add($('nav'),'button',n);btn.onclick=()=>{mode=i;reset()};return btn});
+const storage='github-trending-top10:manual:v1',low=x=>x.repo.toLowerCase(),local=new Map(),today=()=>new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Taipei'});
+function parseRepo(value){
+let m=value.trim().match(/^(?:https:\/\/github\.com\/)?([a-z0-9][a-z0-9-]{0,38})\/([a-z0-9_.-]{1,104})\/?(?:[?#].*)?$/i);
+if(!m)return '';let name=m[2].replace(/\.git$/i,'');return !name||name.length>100||/^\.+$/.test(name)?'':m[1]+'/'+name
+}
+try{for(let x of JSON.parse(localStorage.getItem(storage)||'[]'))if(parseRepo(x.repo)===x.repo&&typeof x.added==='string')local.set(low(x),x)}catch{warn()}
+let projects,archive;
+function merge(){
+let map=new Map(ranked.map(x=>[low(x),x]));archive=[];
+let seen=new Set();
+for(let x of [...manual,...local.values()]){
+let id=low(x);if(seen.has(id))continue;seen.add(id);
+let row={...x,...map.get(id),local:!manual.some(y=>low(y)===id),archived:true};map.set(id,row);archive.push(row)}
+projects=[...map.values()]
+}
+merge();
+new Set([...projects.map(r=>r.category),'RF／EDA','其他']).forEach(c=>{cat.add(new Option(c,c));$('#kind').add(new Option(c,c))});
+$('#kind').value='其他';
+function share(row){
+$('#publish').hidden=false;
+$('#snippet').value=JSON.stringify({repo:row.repo,category:row.category,tech:row.tech,why:row.why,added:row.added},null,2)+(manual.length?',':'')
+}
+$('#copy').onclick=async()=>{let el=$('#snippet');el.select();try{await navigator.clipboard.writeText(el.value);$('#msg').textContent='已複製，尚未公開。'}catch{$('#msg').textContent='請手動複製已選取的資料。'}};
+$('#save').oninput=()=>{$('#publish').hidden=true;$('#msg').textContent=''};
+$('#save').onsubmit=e=>{
+e.preventDefault();let repo=parseRepo($('#url').value),msg=$('#msg');$('#publish').hidden=true;
+if(!repo){msg.textContent='請輸入 GitHub 專案根網址或 owner/repo。';return}
+let id=repo.toLowerCase(),row=projects.find(x=>low(x)===id);
+if(row){msg.textContent=row.repo+' 已收錄，未重複新增。';if(row.local)share(row)}
+else{
+row={repo,category:$('#kind').value,tech:$('#memo').value.trim()||'手動收錄',why:'',added:today()};
+try{let rows=JSON.parse(localStorage.getItem(storage)||'[]');if(rows.some(x=>low(x)===id)){msg.textContent='其他分頁已收錄，請重新整理。';return}localStorage.setItem(storage,JSON.stringify([...rows,row]))}catch{warn();msg.textContent='無法儲存，請檢查瀏覽器設定。';return}
+local.set(id,row);merge();share(row);msg.textContent=repo+' 已存到本機，尚未公開。';$('#save').reset();$('#kind').value='其他'}
+mode=row.archived||local.has(id)?4:1;cat.value=q.value='';sort.selectedIndex=0;reset()
+};
+const names=['最新 Top 10','全部專案','我的收藏','待研究','手動歸檔'],tabs=names.map((n,i)=>{let btn=add($('nav'),'button',n);btn.onclick=()=>{mode=i;reset()};return btn});
 function reset(){limit=30;render()}
 function render(){
-let groups=[projects.filter(r=>r.last===updated),projects,...[1,2].map(bit=>projects.filter(r=>marks.get(r.repo.toLowerCase())&bit))];
+let groups=[ranked.filter(r=>r.last===updated),projects,...[1,2].map(bit=>projects.filter(r=>marks.get(r.repo.toLowerCase())&bit)),archive];
 tabs.forEach((t,i)=>{t.textContent=names[i]+' · '+groups[i].length;t.setAttribute('aria-pressed',i===mode)});
 let words=q.value.toLowerCase().trim().split(/\s+/);
 let list=groups[mode].filter(r=>(!cat.value||r.category===cat.value)&&words.every(w=>[r.repo,r.category,r.tech,r.why].join(' ').toLowerCase().includes(w)));
-list.sort((a,b)=>[0,b.count-a.count,a.best-b.best,(b.stars??-1)-(a.stars??-1),b.first.localeCompare(a.first)][sort.selectedIndex]||b.last.localeCompare(a.last)||a.rank-b.rank);
+const recent=x=>x.last||x.added,first=x=>x.first||x.added;
+list.sort((a,b)=>mode===0?a.rank-b.rank:[0,(b.count||0)-(a.count||0),(a.best??99)-(b.best??99),(b.stars??-1)-(a.stars??-1),first(b).localeCompare(first(a))][sort.selectedIndex]||recent(b).localeCompare(recent(a))||(a.rank??99)-(b.rank??99));sort.disabled=mode===0;
 main.replaceChildren();
 for(let r of list.slice(0,limit)){
-let id=r.repo.toLowerCase(),a=add(main,'article','');add(a,'em','#'+r.rank);let s=add(a,'section','');let link=add(s,'a',r.repo);link.href='https://github.com/'+r.repo.split('/').map(encodeURIComponent).join('/');link.target='_blank';link.rel='noopener noreferrer';
-add(s,'p',r.tech+'｜'+r.why);add(s,'small',r.category+' · 上榜 '+r.count+' 天 · 最佳 #'+r.best+' · 首次 '+r.first+' · 最近 '+r.last);add(a,'strong',r.stars===null?'—':'+'+r.stars.toLocaleString()+' ★');
+let id=r.repo.toLowerCase(),a=add(main,'article','');add(a,'em',r.rank?'#'+r.rank:'存');let s=add(a,'section','');let link=add(s,'a',r.repo);link.href='https://github.com/'+r.repo.split('/').map(encodeURIComponent).join('/');link.target='_blank';link.rel='noopener noreferrer';
+add(s,'p',r.tech+(r.why?'｜'+r.why:''));add(s,'small',r.category+(r.archived?' · '+(r.local?'本機':'公開')+'歸檔 '+r.added:'')+(r.rank?' · 上榜 '+r.count+' 天 · 最佳 #'+r.best+' · 首次 '+r.first+' · 最近 '+r.last:''));add(a,'strong',r.stars==null?'—':'+'+r.stars.toLocaleString()+' ★');
 let bar=add(s,'aside','');
+if(r.local)add(bar,'button','公開收錄說明').onclick=()=>{$('details').open=true;$('#msg').textContent=r.repo;share(r);$('details').scrollIntoView()};
 for(let bit of [1,2]){let on=!!(marks.get(id)&bit),btn=add(bar,'button',bit===1?(on?'♥ 已收藏':'♡ 收藏'):(on?'✓ 待研究':'＋ 待研究'));btn.setAttribute('aria-pressed',on);btn.onclick=()=>{
 let value=marks.get(id)^bit;if(value)marks.set(id,value);else marks.delete(id);
 try{localStorage.setItem(key,JSON.stringify([...marks]))}catch{warn()}
@@ -38,7 +79,7 @@ let y=window.scrollY;render();window.scrollTo(0,y)
 more.hidden=list.length<=limit;
 note.textContent=list.length?'符合 '+list.length+' 項 · 顯示 '+Math.min(limit,list.length)+' 項'+(mode?' · # 為最近上榜排名':''):groups[mode].length?'沒有符合條件的專案，請重設篩選。':'清單還是空的，請到全部專案加入。'}
 more.onclick=()=>{limit+=30;render()};
-$('form').onsubmit=e=>e.preventDefault();$('form').onreset=()=>queueMicrotask(reset);
+$('#filter').onsubmit=e=>e.preventDefault();$('#filter').onreset=()=>queueMicrotask(reset);
 cat.onchange=sort.onchange=q.oninput=reset;render()
 }).catch(()=>note.textContent='資料讀取失敗，請稍後重新整理。')
 </script></html>
