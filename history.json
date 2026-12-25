@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "source": "https://github.com/trending",
   "projects": [
     {
@@ -320,11 +320,11 @@
       "tech": "Python；桌面、瀏覽器與終端自動化",
       "why": "在隔離機器上比較不同規劃與執行模型，並檢查工具核准、操作紀錄及任務成果。",
       "first": "2026-12-23",
-      "count": 1,
+      "count": 2,
       "best": 1,
-      "stars": 2494,
-      "last": "2026-12-23",
-      "rank": 1
+      "stars": 1654,
+      "last": "2026-12-25",
+      "rank": 4
     },
     {
       "repo": "deepseek-ai/3FS",
@@ -344,11 +344,11 @@
       "tech": "Python；具型別的 API 用戶端",
       "why": "將獲授權網站的介面整理為有型別的用戶端，方便不同開發助手共用資料結構。",
       "first": "2026-12-23",
-      "count": 1,
+      "count": 2,
       "best": 4,
-      "stars": 457,
-      "last": "2026-12-23",
-      "rank": 4
+      "stars": 851,
+      "last": "2026-12-25",
+      "rank": 7
     },
     {
       "repo": "google/skills",
@@ -356,11 +356,11 @@
       "tech": "Python；Google 產品與雲端技能庫",
       "why": "可針對專案挑選所需技能，讓多種開發助手沿用同一套產品操作規範。",
       "first": "2026-12-23",
-      "count": 1,
-      "best": 5,
-      "stars": 109,
-      "last": "2026-12-23",
-      "rank": 5
+      "count": 2,
+      "best": 3,
+      "stars": 265,
+      "last": "2026-12-25",
+      "rank": 3
     },
     {
       "repo": "alibaba/open-code-review",
@@ -368,11 +368,11 @@
       "tech": "Go；混合式程式碼審查",
       "why": "固定規則負責選檔與定位行號，語言模型補充跨檔案判斷，方便逐行複核。",
       "first": "2026-12-23",
-      "count": 1,
+      "count": 2,
       "best": 9,
-      "stars": 55,
-      "last": "2026-12-23",
-      "rank": 9
+      "stars": 440,
+      "last": "2026-12-25",
+      "rank": 10
     },
     {
       "repo": "mlflow/mlflow",
@@ -493,6 +493,78 @@
       "count": 1,
       "rank": 10,
       "best": 10
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "category": "前端",
+      "tech": "Python；跨平台介面設計技能",
+      "why": "依產品需求搭配配色、字體與元件風格，讓不同頁面沿用同一套設計。",
+      "first": "2026-12-25",
+      "count": 1,
+      "best": 1,
+      "stars": 1267,
+      "rank": 1,
+      "last": "2026-12-25"
+    },
+    {
+      "repo": "google-gemini/demolab",
+      "category": "開發工具",
+      "tech": "JavaScript；Gemini 示範專案與技能",
+      "why": "公開示範所用的提示與腳本，開發者可重現互動介面，再替換成自己的需求。",
+      "first": "2026-12-25",
+      "count": 1,
+      "best": 2,
+      "stars": 550,
+      "rank": 2,
+      "last": "2026-12-25"
+    },
+    {
+      "repo": "earendil-works/pi",
+      "category": "開發工具",
+      "tech": "TypeScript；終端程式開發助手與模型介面",
+      "why": "可分別重用模型介面、代理迴圈與終端介面，透過擴充套件加入團隊流程。",
+      "first": "2026-12-25",
+      "count": 1,
+      "best": 5,
+      "stars": 424,
+      "rank": 5,
+      "last": "2026-12-25"
+    },
+    {
+      "repo": "stablyai/orca",
+      "category": "開發工具",
+      "tech": "TypeScript；多個程式開發助手的工作台",
+      "why": "可在本機或遠端並行執行不同助手，從手機查看進度並在需要時介入。",
+      "first": "2026-12-25",
+      "count": 1,
+      "best": 6,
+      "stars": 3015,
+      "rank": 6,
+      "last": "2026-12-25"
+    },
+    {
+      "repo": "f/prompts.chat",
+      "category": "AI 工具",
+      "tech": "MDX；可自架的提示詞資料庫",
+      "why": "把散落在個人對話的提示詞整理成團隊可搜尋、收藏與重用的範本。",
+      "first": "2026-12-25",
+      "count": 1,
+      "best": 8,
+      "stars": 146,
+      "rank": 8,
+      "last": "2026-12-25"
+    },
+    {
+      "repo": "hacksider/Deep-Live-Cam",
+      "category": "AI 工具",
+      "tech": "Python；即時人臉替換與影片特效",
+      "why": "用單張人像即可預覽即時特效，適合使用本人或已獲同意的素材並標示合成內容。",
+      "first": "2026-12-25",
+      "count": 1,
+      "best": 9,
+      "stars": 447,
+      "rank": 9,
+      "last": "2026-12-25"
     }
   ]
 }
