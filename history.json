@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "source": "https://github.com/trending",
   "projects": [
     {
@@ -344,10 +344,10 @@
       "tech": "Python；具型別的 API 用戶端",
       "why": "將獲授權網站的介面整理為有型別的用戶端，方便不同開發助手共用資料結構。",
       "first": "2026-12-23",
-      "count": 2,
+      "count": 3,
       "best": 4,
-      "stars": 851,
-      "last": "2026-12-25",
+      "stars": 1522,
+      "last": "2026-12-26",
       "rank": 7
     },
     {
@@ -368,22 +368,22 @@
       "tech": "Go；混合式程式碼審查",
       "why": "固定規則負責選檔與定位行號，語言模型補充跨檔案判斷，方便逐行複核。",
       "first": "2026-12-23",
-      "count": 2,
-      "best": 9,
-      "stars": 440,
-      "last": "2026-12-25",
-      "rank": 10
+      "count": 3,
+      "best": 4,
+      "stars": 455,
+      "last": "2026-12-26",
+      "rank": 4
     },
     {
       "repo": "mlflow/mlflow",
-      "stars": 14,
+      "stars": 95,
       "category": "AI 工具",
       "tech": "Python；實驗追蹤與代理評測",
       "why": "將模型參數、結果與執行軌跡放在一起，方便追查哪次變更影響品質與成本。",
       "first": "2026-12-24",
-      "last": "2026-12-24",
-      "count": 1,
-      "rank": 1,
+      "last": "2026-12-26",
+      "count": 2,
+      "rank": 5,
       "best": 1
     },
     {
@@ -500,11 +500,11 @@
       "tech": "Python；跨平台介面設計技能",
       "why": "依產品需求搭配配色、字體與元件風格，讓不同頁面沿用同一套設計。",
       "first": "2026-12-25",
-      "count": 1,
+      "count": 2,
       "best": 1,
-      "stars": 1267,
-      "rank": 1,
-      "last": "2026-12-25"
+      "stars": 1963,
+      "rank": 6,
+      "last": "2026-12-26"
     },
     {
       "repo": "google-gemini/demolab",
@@ -512,11 +512,11 @@
       "tech": "JavaScript；Gemini 示範專案與技能",
       "why": "公開示範所用的提示與腳本，開發者可重現互動介面，再替換成自己的需求。",
       "first": "2026-12-25",
-      "count": 1,
+      "count": 2,
       "best": 2,
-      "stars": 550,
-      "rank": 2,
-      "last": "2026-12-25"
+      "stars": 882,
+      "rank": 3,
+      "last": "2026-12-26"
     },
     {
       "repo": "earendil-works/pi",
@@ -565,6 +565,66 @@
       "stars": 447,
       "rank": 9,
       "last": "2026-12-25"
+    },
+    {
+      "repo": "Thysrael/Horizon",
+      "category": "AI 工具",
+      "tech": "Python；多來源新聞簡報",
+      "why": "依主題設定評分門檻，合併不同來源的重複報導，保留社群討論與背景。",
+      "first": "2026-12-26",
+      "count": 1,
+      "best": 1,
+      "stars": 1026,
+      "rank": 1,
+      "last": "2026-12-26"
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "category": "開發工具",
+      "tech": "Dart；行動裝置程式開發助手",
+      "why": "可在手機本機執行 DeepSeek Harness，也能連回遠端電腦接手工作，不必在手機安裝完整執行環境。",
+      "first": "2026-12-26",
+      "count": 1,
+      "best": 2,
+      "stars": 2386,
+      "rank": 2,
+      "last": "2026-12-26"
+    },
+    {
+      "repo": "Gamer92000/echo-dot-assist",
+      "category": "基礎設施",
+      "tech": "C；Home Assistant 本地語音終端",
+      "why": "保留部分舊款 Echo 的麥克風處理與喚醒詞功能，改用 ESPHome 或 Wyoming 連接本地語音服務。",
+      "first": "2026-12-26",
+      "count": 1,
+      "best": 8,
+      "stars": 293,
+      "rank": 8,
+      "last": "2026-12-26"
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-TUI",
+      "category": "開發工具",
+      "tech": "TypeScript；DeepSeek Harness 終端介面",
+      "why": "並排顯示程式碼差異，透過側欄和時間軸追蹤長任務，減少翻找終端輸出的時間。",
+      "first": "2026-12-26",
+      "count": 1,
+      "best": 9,
+      "stars": 55,
+      "rank": 9,
+      "last": "2026-12-26"
+    },
+    {
+      "repo": "pydantic/monty",
+      "category": "資安",
+      "tech": "Rust；執行 AI 產生的 Python 程式碼",
+      "why": "以受限的 Python 語法與資源上限執行短程式，不必逐次啟動容器，但無法直接取代完整的 Python 環境。",
+      "first": "2026-12-26",
+      "count": 1,
+      "best": 10,
+      "stars": 281,
+      "rank": 10,
+      "last": "2026-12-26"
     }
   ],
   "manual": [
