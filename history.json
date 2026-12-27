@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "source": "https://github.com/trending",
   "projects": [
     {
@@ -344,11 +344,11 @@
       "tech": "Python；具型別的 API 用戶端",
       "why": "將獲授權網站的介面整理為有型別的用戶端，方便不同開發助手共用資料結構。",
       "first": "2026-12-23",
-      "count": 3,
+      "count": 4,
       "best": 4,
-      "stars": 1522,
-      "last": "2026-12-26",
-      "rank": 7
+      "stars": 1377,
+      "last": "2026-12-27",
+      "rank": 5
     },
     {
       "repo": "google/skills",
@@ -368,11 +368,11 @@
       "tech": "Go；混合式程式碼審查",
       "why": "固定規則負責選檔與定位行號，語言模型補充跨檔案判斷，方便逐行複核。",
       "first": "2026-12-23",
-      "count": 3,
+      "count": 4,
       "best": 4,
-      "stars": 455,
-      "last": "2026-12-26",
-      "rank": 4
+      "stars": 437,
+      "last": "2026-12-27",
+      "rank": 8
     },
     {
       "repo": "mlflow/mlflow",
@@ -500,11 +500,11 @@
       "tech": "Python；跨平台介面設計技能",
       "why": "依產品需求搭配配色、字體與元件風格，讓不同頁面沿用同一套設計。",
       "first": "2026-12-25",
-      "count": 2,
+      "count": 3,
       "best": 1,
-      "stars": 1963,
-      "rank": 6,
-      "last": "2026-12-26"
+      "stars": 1280,
+      "rank": 3,
+      "last": "2026-12-27"
     },
     {
       "repo": "google-gemini/demolab",
@@ -512,11 +512,11 @@
       "tech": "JavaScript；Gemini 示範專案與技能",
       "why": "公開示範所用的提示與腳本，開發者可重現互動介面，再替換成自己的需求。",
       "first": "2026-12-25",
-      "count": 2,
+      "count": 3,
       "best": 2,
-      "stars": 882,
-      "rank": 3,
-      "last": "2026-12-26"
+      "stars": 736,
+      "rank": 9,
+      "last": "2026-12-27"
     },
     {
       "repo": "earendil-works/pi",
@@ -572,11 +572,11 @@
       "tech": "Python；多來源新聞簡報",
       "why": "依主題設定評分門檻，合併不同來源的重複報導，保留社群討論與背景。",
       "first": "2026-12-26",
-      "count": 1,
+      "count": 2,
       "best": 1,
-      "stars": 1026,
+      "stars": 1295,
       "rank": 1,
-      "last": "2026-12-26"
+      "last": "2026-12-27"
     },
     {
       "repo": "ccch1mneyyy/dsh-Go",
@@ -625,6 +625,66 @@
       "stars": 281,
       "rank": 10,
       "last": "2026-12-26"
+    },
+    {
+      "repo": "0x0funky/agent-sprite-forge",
+      "category": "AI 工具",
+      "tech": "Python；二維遊戲美術與原型製作",
+      "why": "從角色、動作到地圖接成可在瀏覽器試玩的原型，方便先驗證操作手感。",
+      "first": "2026-12-27",
+      "count": 1,
+      "best": 2,
+      "stars": 519,
+      "rank": 2,
+      "last": "2026-12-27"
+    },
+    {
+      "repo": "google/or-tools",
+      "category": "開發工具",
+      "tech": "C++、Python；限制式最佳化與排程",
+      "why": "將設備互斥、任務順序和工時寫成限制條件，再求解可行排程或縮短完工時間。",
+      "first": "2026-12-27",
+      "count": 1,
+      "best": 4,
+      "stars": 247,
+      "rank": 4,
+      "last": "2026-12-27"
+    },
+    {
+      "repo": "anthropics/claude-code-action",
+      "category": "開發工具",
+      "tech": "TypeScript；GitHub Actions 程式開發助手",
+      "why": "在議題與合併請求中回答程式問題或實作修改，讓需求與變更留在同一討論串。",
+      "first": "2026-12-27",
+      "count": 1,
+      "best": 6,
+      "stars": 251,
+      "rank": 6,
+      "last": "2026-12-27"
+    },
+    {
+      "repo": "thesysdev/openui",
+      "category": "前端",
+      "tech": "TypeScript；生成式使用者介面",
+      "why": "由開發者定義元件，模型以 OpenUI Lang 串流描述介面，讓回覆可直接呈現為互動元件。",
+      "first": "2026-12-27",
+      "count": 1,
+      "best": 7,
+      "stars": 910,
+      "rank": 7,
+      "last": "2026-12-27"
+    },
+    {
+      "repo": "future-agi/future-agi",
+      "category": "AI 工具",
+      "tech": "Python；可自架的模型與代理評測平台",
+      "why": "串接執行紀錄、資料集、模擬和評測，方便用相同案例檢查改版是否重現舊錯誤。",
+      "first": "2026-12-27",
+      "count": 1,
+      "best": 10,
+      "stars": 698,
+      "rank": 10,
+      "last": "2026-12-27"
     }
   ],
   "manual": [
