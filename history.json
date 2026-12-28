@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "source": "https://github.com/trending",
   "projects": [
     {
@@ -509,14 +509,14 @@
     {
       "repo": "google-gemini/demolab",
       "category": "開發工具",
-      "tech": "JavaScript；Gemini 示範專案與技能",
-      "why": "公開示範所用的提示與腳本，開發者可重現互動介面，再替換成自己的需求。",
+      "tech": "JavaScript、HTML、SVG／Gemini 示範",
+      "why": "公開提示詞與腳本，讓開發者重現研究資料轉圖表與技術示意圖的流程。",
       "first": "2026-12-25",
-      "count": 3,
+      "count": 4,
       "best": 2,
-      "stars": 736,
-      "rank": 9,
-      "last": "2026-12-27"
+      "stars": 505,
+      "rank": 7,
+      "last": "2026-12-28"
     },
     {
       "repo": "earendil-works/pi",
@@ -569,14 +569,14 @@
     {
       "repo": "Thysrael/Horizon",
       "category": "AI 工具",
-      "tech": "Python；多來源新聞簡報",
-      "why": "依主題設定評分門檻，合併不同來源的重複報導，保留社群討論與背景。",
+      "tech": "Python／技術情報彙整",
+      "why": "整合 RSS、GitHub 與 Reddit，將重複新聞合併、評分並產生中英雙語摘要。",
       "first": "2026-12-26",
-      "count": 2,
+      "count": 3,
       "best": 1,
-      "stars": 1295,
+      "stars": 1578,
       "rank": 1,
-      "last": "2026-12-27"
+      "last": "2026-12-28"
     },
     {
       "repo": "ccch1mneyyy/dsh-Go",
@@ -629,26 +629,26 @@
     {
       "repo": "0x0funky/agent-sprite-forge",
       "category": "AI 工具",
-      "tech": "Python；二維遊戲美術與原型製作",
-      "why": "從角色、動作到地圖接成可在瀏覽器試玩的原型，方便先驗證操作手感。",
+      "tech": "Python／2D 遊戲原型",
+      "why": "把角色、動作與地圖串成可在瀏覽器試玩的遊戲，直接檢查素材搭配效果。",
       "first": "2026-12-27",
-      "count": 1,
+      "count": 2,
       "best": 2,
-      "stars": 519,
+      "stars": 770,
       "rank": 2,
-      "last": "2026-12-27"
+      "last": "2026-12-28"
     },
     {
       "repo": "google/or-tools",
       "category": "開發工具",
-      "tech": "C++、Python；限制式最佳化與排程",
-      "why": "將設備互斥、任務順序和工時寫成限制條件，再求解可行排程或縮短完工時間。",
+      "tech": "C++、Python／組合最佳化",
+      "why": "可同時考量設備、人員與時段限制，求解多項工作共用資源的排程。",
       "first": "2026-12-27",
-      "count": 1,
+      "count": 2,
       "best": 4,
-      "stars": 247,
-      "rank": 4,
-      "last": "2026-12-27"
+      "stars": 645,
+      "rank": 5,
+      "last": "2026-12-28"
     },
     {
       "repo": "anthropics/claude-code-action",
@@ -685,6 +685,78 @@
       "stars": 698,
       "rank": 10,
       "last": "2026-12-27"
+    },
+    {
+      "repo": "Panniantong/Agent-Reach",
+      "first": "2026-12-28",
+      "count": 1,
+      "best": 3,
+      "stars": 1925,
+      "category": "AI 工具",
+      "tech": "Python／跨平台搜尋 CLI",
+      "why": "讓 Agent 從同一命令列搜尋 GitHub、Reddit 與影音平台，減少逐站串接工作。",
+      "last": "2026-12-28",
+      "rank": 3
+    },
+    {
+      "repo": "sergebulaev/linkedin-skills",
+      "first": "2026-12-28",
+      "count": 1,
+      "best": 4,
+      "stars": 679,
+      "category": "辦公",
+      "tech": "Python／LinkedIn 內容規劃",
+      "why": "將動態分析、貼文草稿、留言與發布規劃拆成 12 個 Claude Code 和 Codex 技能。",
+      "last": "2026-12-28",
+      "rank": 4
+    },
+    {
+      "repo": "opendatalab/MinerU",
+      "first": "2026-12-28",
+      "count": 1,
+      "best": 6,
+      "stars": 962,
+      "category": "AI 工具",
+      "tech": "Python／文件解析與 OCR",
+      "why": "將 PDF 與 Office 文件中的表格、公式和圖片轉成 Markdown 或 JSON，保留原頁定位。",
+      "last": "2026-12-28",
+      "rank": 6
+    },
+    {
+      "repo": "openai/whisper",
+      "first": "2026-12-28",
+      "count": 1,
+      "best": 8,
+      "stars": 249,
+      "category": "AI 工具",
+      "tech": "Python／多語語音辨識",
+      "why": "同一模型支援多語轉錄、語言辨識與翻譯成英文，可在本機處理會議錄音。",
+      "last": "2026-12-28",
+      "rank": 8
+    },
+    {
+      "repo": "yushui2022/Moltskin-Browser",
+      "first": "2026-12-28",
+      "count": 1,
+      "best": 9,
+      "stars": 227,
+      "category": "開發工具",
+      "tech": "Python、Chromium／瀏覽器環境管理",
+      "why": "以獨立設定檔分開不同任務的瀏覽狀態，讓本機 Agent 分別操作測試環境。",
+      "last": "2026-12-28",
+      "rank": 9
+    },
+    {
+      "repo": "HeyPuter/everything",
+      "first": "2026-12-28",
+      "count": 1,
+      "best": 10,
+      "stars": 1465,
+      "category": "辦公",
+      "tech": "JavaScript／網頁版軟體替代方案",
+      "why": "將試算表、文件、簡報與白板的線上試用及原始碼並列，方便逐項評估替代可行性。",
+      "last": "2026-12-28",
+      "rank": 10
     }
   ],
   "manual": [
