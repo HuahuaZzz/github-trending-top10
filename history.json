@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "source": "https://github.com/trending",
   "projects": [
     {
@@ -572,11 +572,11 @@
       "tech": "Python／技術情報彙整",
       "why": "整合 RSS、GitHub 與 Reddit，將重複新聞合併、評分並產生中英雙語摘要。",
       "first": "2026-12-26",
-      "count": 3,
+      "count": 4,
       "best": 1,
-      "stars": 1578,
-      "rank": 1,
-      "last": "2026-12-28"
+      "stars": 1851,
+      "rank": 2,
+      "last": "2026-12-29"
     },
     {
       "repo": "ccch1mneyyy/dsh-Go",
@@ -632,11 +632,11 @@
       "tech": "Python／2D 遊戲原型",
       "why": "把角色、動作與地圖串成可在瀏覽器試玩的遊戲，直接檢查素材搭配效果。",
       "first": "2026-12-27",
-      "count": 2,
-      "best": 2,
-      "stars": 770,
-      "rank": 2,
-      "last": "2026-12-28"
+      "count": 3,
+      "best": 1,
+      "stars": 1490,
+      "rank": 1,
+      "last": "2026-12-29"
     },
     {
       "repo": "google/or-tools",
@@ -644,11 +644,11 @@
       "tech": "C++、Python／組合最佳化",
       "why": "可同時考量設備、人員與時段限制，求解多項工作共用資源的排程。",
       "first": "2026-12-27",
-      "count": 2,
+      "count": 3,
       "best": 4,
-      "stars": 645,
-      "rank": 5,
-      "last": "2026-12-28"
+      "stars": 604,
+      "rank": 7,
+      "last": "2026-12-29"
     },
     {
       "repo": "anthropics/claude-code-action",
@@ -689,14 +689,14 @@
     {
       "repo": "Panniantong/Agent-Reach",
       "first": "2026-12-28",
-      "count": 1,
+      "count": 2,
       "best": 3,
-      "stars": 1925,
+      "stars": 2228,
       "category": "AI 工具",
       "tech": "Python／跨平台搜尋 CLI",
       "why": "讓 Agent 從同一命令列搜尋 GitHub、Reddit 與影音平台，減少逐站串接工作。",
-      "last": "2026-12-28",
-      "rank": 3
+      "last": "2026-12-29",
+      "rank": 9
     },
     {
       "repo": "sergebulaev/linkedin-skills",
@@ -713,14 +713,14 @@
     {
       "repo": "opendatalab/MinerU",
       "first": "2026-12-28",
-      "count": 1,
+      "count": 2,
       "best": 6,
-      "stars": 962,
+      "stars": 1076,
       "category": "AI 工具",
       "tech": "Python／文件解析與 OCR",
       "why": "將 PDF 與 Office 文件中的表格、公式和圖片轉成 Markdown 或 JSON，保留原頁定位。",
-      "last": "2026-12-28",
-      "rank": 6
+      "last": "2026-12-29",
+      "rank": 10
     },
     {
       "repo": "openai/whisper",
@@ -737,14 +737,14 @@
     {
       "repo": "yushui2022/Moltskin-Browser",
       "first": "2026-12-28",
-      "count": 1,
-      "best": 9,
-      "stars": 227,
+      "count": 2,
+      "best": 8,
+      "stars": 532,
       "category": "開發工具",
       "tech": "Python、Chromium／瀏覽器環境管理",
       "why": "以獨立設定檔分開不同任務的瀏覽狀態，讓本機 Agent 分別操作測試環境。",
-      "last": "2026-12-28",
-      "rank": 9
+      "last": "2026-12-29",
+      "rank": 8
     },
     {
       "repo": "HeyPuter/everything",
@@ -757,6 +757,54 @@
       "why": "將試算表、文件、簡報與白板的線上試用及原始碼並列，方便逐項評估替代可行性。",
       "last": "2026-12-28",
       "rank": 10
+    },
+    {
+      "repo": "thisnick/agent-wechat",
+      "category": "辦公",
+      "tech": "Rust／微信桌面與自動化用戶端",
+      "why": "同時提供桌面、命令列與 HTTP API，讓人員和 AI 助理使用同一套通訊介面。",
+      "first": "2026-12-29",
+      "count": 1,
+      "best": 3,
+      "stars": 873,
+      "last": "2026-12-29",
+      "rank": 3
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "category": "資安",
+      "tech": "Python／紅隊演練研究",
+      "why": "把多步驟資安演練交給自主代理，值得關注授權範圍、操作紀錄與人工覆核。",
+      "first": "2026-12-29",
+      "count": 1,
+      "best": 4,
+      "stars": 1547,
+      "last": "2026-12-29",
+      "rank": 4
+    },
+    {
+      "repo": "NVIDIA/warp",
+      "category": "開發工具",
+      "tech": "Python、JIT／GPU 模擬與幾何運算",
+      "why": "把 Python 函式即時編譯為 CPU 或 GPU 核心，支援可微分模擬與 PyTorch、JAX 整合。",
+      "first": "2026-12-29",
+      "count": 1,
+      "best": 5,
+      "stars": 680,
+      "last": "2026-12-29",
+      "rank": 5
+    },
+    {
+      "repo": "lusor-ai/lusor",
+      "category": "基礎設施",
+      "tech": "TypeScript／行動裝置真機自動化",
+      "why": "同時支援本機與雲端實體手機，固定流程用腳本，畫面變動時可交由 AI 處理。",
+      "first": "2026-12-29",
+      "count": 1,
+      "best": 6,
+      "stars": 922,
+      "last": "2026-12-29",
+      "rank": 6
     }
   ],
   "manual": [
