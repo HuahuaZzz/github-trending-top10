@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "source": "https://github.com/trending",
   "projects": [
     {
       "repo": "mattpocock/skills",
-      "stars": 1170,
+      "stars": 1134,
       "category": "開發工具",
       "tech": "工程技能庫",
       "why": "把需求釐清、測試與程式審查拆成可重用的工程技能。",
       "first": "2026-12-19",
-      "last": "2026-12-20",
-      "count": 2,
-      "rank": 5,
+      "last": "2026-12-30",
+      "count": 3,
+      "rank": 8,
       "best": 1
     },
     {
@@ -572,11 +572,11 @@
       "tech": "Python／技術情報彙整",
       "why": "整合 RSS、GitHub 與 Reddit，將重複新聞合併、評分並產生中英雙語摘要。",
       "first": "2026-12-26",
-      "count": 4,
+      "count": 5,
       "best": 1,
-      "stars": 1851,
-      "rank": 2,
-      "last": "2026-12-29"
+      "stars": 1197,
+      "rank": 3,
+      "last": "2026-12-30"
     },
     {
       "repo": "ccch1mneyyy/dsh-Go",
@@ -632,11 +632,11 @@
       "tech": "Python／2D 遊戲原型",
       "why": "把角色、動作與地圖串成可在瀏覽器試玩的遊戲，直接檢查素材搭配效果。",
       "first": "2026-12-27",
-      "count": 3,
+      "count": 4,
       "best": 1,
-      "stars": 1490,
+      "stars": 2086,
       "rank": 1,
-      "last": "2026-12-29"
+      "last": "2026-12-30"
     },
     {
       "repo": "google/or-tools",
@@ -689,14 +689,14 @@
     {
       "repo": "Panniantong/Agent-Reach",
       "first": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "best": 3,
-      "stars": 2228,
+      "stars": 1676,
       "category": "AI 工具",
       "tech": "Python／跨平台搜尋 CLI",
       "why": "讓 Agent 從同一命令列搜尋 GitHub、Reddit 與影音平台，減少逐站串接工作。",
-      "last": "2026-12-29",
-      "rank": 9
+      "last": "2026-12-30",
+      "rank": 7
     },
     {
       "repo": "sergebulaev/linkedin-skills",
@@ -749,13 +749,13 @@
     {
       "repo": "HeyPuter/everything",
       "first": "2026-12-28",
-      "count": 1,
+      "count": 2,
       "best": 10,
-      "stars": 1465,
+      "stars": 692,
       "category": "辦公",
       "tech": "JavaScript／網頁版軟體替代方案",
       "why": "將試算表、文件、簡報與白板的線上試用及原始碼並列，方便逐項評估替代可行性。",
-      "last": "2026-12-28",
+      "last": "2026-12-30",
       "rank": 10
     },
     {
@@ -764,11 +764,11 @@
       "tech": "Rust／微信桌面與自動化用戶端",
       "why": "同時提供桌面、命令列與 HTTP API，讓人員和 AI 助理使用同一套通訊介面。",
       "first": "2026-12-29",
-      "count": 1,
+      "count": 2,
       "best": 3,
-      "stars": 873,
-      "last": "2026-12-29",
-      "rank": 3
+      "stars": 1877,
+      "last": "2026-12-30",
+      "rank": 4
     },
     {
       "repo": "BitterSecurity/Decepticon",
@@ -776,11 +776,11 @@
       "tech": "Python／紅隊演練研究",
       "why": "把多步驟資安演練交給自主代理，值得關注授權範圍、操作紀錄與人工覆核。",
       "first": "2026-12-29",
-      "count": 1,
-      "best": 4,
-      "stars": 1547,
-      "last": "2026-12-29",
-      "rank": 4
+      "count": 2,
+      "best": 2,
+      "stars": 2508,
+      "last": "2026-12-30",
+      "rank": 2
     },
     {
       "repo": "NVIDIA/warp",
@@ -805,6 +805,42 @@
       "stars": 922,
       "last": "2026-12-29",
       "rank": 6
+    },
+    {
+      "repo": "shinyobjectz/raea",
+      "category": "前端",
+      "tech": "React、TypeScript、Rust、Bevy／本機 GPU 渲染",
+      "why": "將影片、動態圖形與三維場景寫成可修改的程式碼，在自己的 GPU 渲染，方便逐版比較。",
+      "first": "2026-12-30",
+      "count": 1,
+      "best": 5,
+      "stars": 295,
+      "last": "2026-12-30",
+      "rank": 5
+    },
+    {
+      "repo": "infiniflow/ragflow",
+      "category": "後端",
+      "tech": "Go、RAG／文件檢索與代理知識庫",
+      "why": "結合文件解析、檢索與預建代理範本，讓不同工作流程共用同一批資料。",
+      "first": "2026-12-30",
+      "count": 1,
+      "best": 6,
+      "stars": 280,
+      "last": "2026-12-30",
+      "rank": 6
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "category": "前端",
+      "tech": "Rust、AI 設計技能／介面審查",
+      "why": "把設計評論、介面稽核與視覺微調拆成不同操作，方便先定位問題再修改。",
+      "first": "2026-12-30",
+      "count": 1,
+      "best": 9,
+      "stars": 561,
+      "last": "2026-12-30",
+      "rank": 9
     }
   ],
   "manual": [
