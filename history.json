@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "source": "https://github.com/trending",
   "projects": [
     {
       "repo": "mattpocock/skills",
-      "stars": 1134,
+      "stars": 1689,
       "category": "開發工具",
       "tech": "工程技能庫",
       "why": "把需求釐清、測試與程式審查拆成可重用的工程技能。",
       "first": "2026-12-19",
-      "last": "2026-12-30",
-      "count": 3,
-      "rank": 8,
+      "last": "2026-12-31",
+      "count": 4,
+      "rank": 3,
       "best": 1
     },
     {
@@ -632,11 +632,11 @@
       "tech": "Python／2D 遊戲原型",
       "why": "把角色、動作與地圖串成可在瀏覽器試玩的遊戲，直接檢查素材搭配效果。",
       "first": "2026-12-27",
-      "count": 4,
+      "count": 5,
       "best": 1,
-      "stars": 2086,
-      "rank": 1,
-      "last": "2026-12-30"
+      "stars": 2326,
+      "rank": 2,
+      "last": "2026-12-31"
     },
     {
       "repo": "google/or-tools",
@@ -713,13 +713,13 @@
     {
       "repo": "opendatalab/MinerU",
       "first": "2026-12-28",
-      "count": 2,
+      "count": 3,
       "best": 6,
-      "stars": 1076,
+      "stars": 403,
       "category": "AI 工具",
       "tech": "Python／文件解析與 OCR",
       "why": "將 PDF 與 Office 文件中的表格、公式和圖片轉成 Markdown 或 JSON，保留原頁定位。",
-      "last": "2026-12-29",
+      "last": "2026-12-31",
       "rank": 10
     },
     {
@@ -761,14 +761,14 @@
     {
       "repo": "thisnick/agent-wechat",
       "category": "辦公",
-      "tech": "Rust／微信桌面與自動化用戶端",
-      "why": "同時提供桌面、命令列與 HTTP API，讓人員和 AI 助理使用同一套通訊介面。",
+      "tech": "原為 Rust 微信用戶端／目前暫停開發",
+      "why": "原先整合桌面、命令列與 API；作者已移除版本下載並暫停問題與合併請求，仍在日榜但不宜新導入。",
       "first": "2026-12-29",
-      "count": 2,
+      "count": 3,
       "best": 3,
-      "stars": 1877,
-      "last": "2026-12-30",
-      "rank": 4
+      "stars": 1024,
+      "last": "2026-12-31",
+      "rank": 8
     },
     {
       "repo": "BitterSecurity/Decepticon",
@@ -776,11 +776,11 @@
       "tech": "Python／紅隊演練研究",
       "why": "把多步驟資安演練交給自主代理，值得關注授權範圍、操作紀錄與人工覆核。",
       "first": "2026-12-29",
-      "count": 2,
+      "count": 3,
       "best": 2,
-      "stars": 2508,
-      "last": "2026-12-30",
-      "rank": 2
+      "stars": 2052,
+      "last": "2026-12-31",
+      "rank": 6
     },
     {
       "repo": "NVIDIA/warp",
@@ -824,11 +824,11 @@
       "tech": "Go、RAG／文件檢索與代理知識庫",
       "why": "結合文件解析、檢索與預建代理範本，讓不同工作流程共用同一批資料。",
       "first": "2026-12-30",
-      "count": 1,
+      "count": 2,
       "best": 6,
-      "stars": 280,
-      "last": "2026-12-30",
-      "rank": 6
+      "stars": 635,
+      "last": "2026-12-31",
+      "rank": 7
     },
     {
       "repo": "pbakaus/impeccable",
@@ -836,10 +836,46 @@
       "tech": "Rust、AI 設計技能／介面審查",
       "why": "把設計評論、介面稽核與視覺微調拆成不同操作，方便先定位問題再修改。",
       "first": "2026-12-30",
+      "count": 2,
+      "best": 5,
+      "stars": 1065,
+      "last": "2026-12-31",
+      "rank": 5
+    },
+    {
+      "repo": "cursor/plugins",
+      "category": "開發工具",
+      "tech": "TypeScript／Cursor 官方外掛與規格",
+      "why": "每個外掛以獨立目錄和清單定義；例如持續學習外掛能從對話擷取重點，逐步更新專案指引。",
+      "first": "2026-12-31",
+      "count": 1,
+      "best": 1,
+      "stars": 2574,
+      "last": "2026-12-31",
+      "rank": 1
+    },
+    {
+      "repo": "OpenBMB/VoxCPM",
+      "category": "AI 工具",
+      "tech": "Python、PyTorch／多語文字轉語音",
+      "why": "VoxCPM2 支援 30 種語言、聲線設計與 48 kHz 輸出，適合製作多語教學旁白。",
+      "first": "2026-12-31",
+      "count": 1,
+      "best": 4,
+      "stars": 495,
+      "last": "2026-12-31",
+      "rank": 4
+    },
+    {
+      "repo": "coreyhaines31/marketingskills",
+      "category": "辦公",
+      "tech": "JavaScript、Agent Skills／行銷工作流程",
+      "why": "將文案、搜尋優化、成效分析與轉換率檢查拆成可供 Codex、Cursor 和 Claude Code 共用的技能。",
+      "first": "2026-12-31",
       "count": 1,
       "best": 9,
-      "stars": 561,
-      "last": "2026-12-30",
+      "stars": 313,
+      "last": "2026-12-31",
       "rank": 9
     }
   ],
