@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "source": "https://github.com/trending",
   "projects": [
     {
       "repo": "mattpocock/skills",
-      "stars": 1689,
+      "stars": 1482,
       "category": "開發工具",
-      "tech": "工程技能庫",
+      "tech": "Shell／工程技能庫",
       "why": "把需求釐清、測試與程式審查拆成可重用的工程技能。",
       "first": "2026-12-19",
-      "last": "2026-12-31",
-      "count": 4,
-      "rank": 3,
+      "last": "2027-01-01",
+      "count": 5,
+      "rank": 2,
       "best": 1
     },
     {
@@ -632,11 +632,11 @@
       "tech": "Python／2D 遊戲原型",
       "why": "把角色、動作與地圖串成可在瀏覽器試玩的遊戲，直接檢查素材搭配效果。",
       "first": "2026-12-27",
-      "count": 5,
+      "count": 6,
       "best": 1,
-      "stars": 2326,
-      "rank": 2,
-      "last": "2026-12-31"
+      "stars": 1251,
+      "rank": 1,
+      "last": "2027-01-01"
     },
     {
       "repo": "google/or-tools",
@@ -713,14 +713,14 @@
     {
       "repo": "opendatalab/MinerU",
       "first": "2026-12-28",
-      "count": 3,
-      "best": 6,
-      "stars": 403,
+      "count": 4,
+      "best": 4,
+      "stars": 971,
       "category": "AI 工具",
       "tech": "Python／文件解析與 OCR",
       "why": "將 PDF 與 Office 文件中的表格、公式和圖片轉成 Markdown 或 JSON，保留原頁定位。",
-      "last": "2026-12-31",
-      "rank": 10
+      "last": "2027-01-01",
+      "rank": 4
     },
     {
       "repo": "openai/whisper",
@@ -809,14 +809,14 @@
     {
       "repo": "shinyobjectz/raea",
       "category": "前端",
-      "tech": "React、TypeScript、Rust、Bevy／本機 GPU 渲染",
+      "tech": "TypeScript、Solid、Three.js／本機 GPU 渲染",
       "why": "將影片、動態圖形與三維場景寫成可修改的程式碼，在自己的 GPU 渲染，方便逐版比較。",
       "first": "2026-12-30",
-      "count": 1,
+      "count": 2,
       "best": 5,
-      "stars": 295,
-      "last": "2026-12-30",
-      "rank": 5
+      "stars": 430,
+      "last": "2027-01-01",
+      "rank": 7
     },
     {
       "repo": "infiniflow/ragflow",
@@ -877,6 +877,78 @@
       "stars": 313,
       "last": "2026-12-31",
       "rank": 9
+    },
+    {
+      "repo": "KeygraphHQ/shannon",
+      "first": "2027-01-01",
+      "count": 1,
+      "best": 3,
+      "stars": 178,
+      "category": "資安",
+      "tech": "TypeScript／網站與 API 安全評估",
+      "why": "將原始碼分析與執行結果對照，讓防守團隊在授權測試環境中排定修補順序。",
+      "last": "2027-01-01",
+      "rank": 3
+    },
+    {
+      "repo": "soxoj/maigret",
+      "first": "2027-01-01",
+      "count": 1,
+      "best": 5,
+      "stars": 134,
+      "category": "資安",
+      "tech": "Python／公開帳號足跡盤點",
+      "why": "協助檢視自身帳號跨站公開程度；相同使用者名稱不等於同一人。",
+      "last": "2027-01-01",
+      "rank": 5
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "first": "2027-01-01",
+      "count": 1,
+      "best": 6,
+      "stars": 1192,
+      "category": "後端",
+      "tech": "TypeScript／網頁資料擷取",
+      "why": "將網頁轉成 Markdown，減少知識庫匯入不同網站時逐站處理版面的工作。",
+      "last": "2027-01-01",
+      "rank": 6
+    },
+    {
+      "repo": "hatchet-dev/hatchet",
+      "first": "2027-01-01",
+      "count": 1,
+      "best": 8,
+      "stars": 22,
+      "category": "基礎設施",
+      "tech": "Go／背景任務與工作流編排",
+      "why": "把佇列、失敗重試和即時監控整合在一起，適合管理耗時的批次任務。",
+      "last": "2027-01-01",
+      "rank": 8
+    },
+    {
+      "repo": "bytedance/deer-flow",
+      "first": "2027-01-01",
+      "count": 1,
+      "best": 9,
+      "stars": 403,
+      "category": "AI 工具",
+      "tech": "Python／長時間多代理任務",
+      "why": "以沙箱、記憶與子代理分工，讓研究、程式開發與內容製作能分階段進行。",
+      "last": "2027-01-01",
+      "rank": 9
+    },
+    {
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "first": "2027-01-01",
+      "count": 1,
+      "best": 10,
+      "stars": 1777,
+      "category": "基礎設施",
+      "tech": "Rust／NVIDIA GPU 與 UEFI 研究",
+      "why": "關注顯示驅動載入前的硬體設定，涉及開機穩定性與韌體安全風險，不建議在主力機嘗試。",
+      "last": "2027-01-01",
+      "rank": 10
     }
   ],
   "manual": [
