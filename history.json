@@ -1,16 +1,16 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "source": "https://github.com/trending",
   "projects": [
     {
       "repo": "mattpocock/skills",
-      "stars": 1482,
+      "stars": 1052,
       "category": "開發工具",
       "tech": "Shell／工程技能庫",
       "why": "把需求釐清、測試與程式審查拆成可重用的工程技能。",
       "first": "2026-12-19",
-      "last": "2027-01-01",
-      "count": 5,
+      "last": "2027-01-02",
+      "count": 6,
       "rank": 2,
       "best": 1
     },
@@ -881,38 +881,38 @@
     {
       "repo": "KeygraphHQ/shannon",
       "first": "2027-01-01",
-      "count": 1,
+      "count": 2,
       "best": 3,
-      "stars": 178,
+      "stars": 450,
       "category": "資安",
       "tech": "TypeScript／網站與 API 安全評估",
       "why": "將原始碼分析與執行結果對照，讓防守團隊在授權測試環境中排定修補順序。",
-      "last": "2027-01-01",
-      "rank": 3
+      "last": "2027-01-02",
+      "rank": 7
     },
     {
       "repo": "soxoj/maigret",
       "first": "2027-01-01",
-      "count": 1,
+      "count": 2,
       "best": 5,
-      "stars": 134,
+      "stars": 683,
       "category": "資安",
       "tech": "Python／公開帳號足跡盤點",
       "why": "協助檢視自身帳號跨站公開程度；相同使用者名稱不等於同一人。",
-      "last": "2027-01-01",
-      "rank": 5
+      "last": "2027-01-02",
+      "rank": 8
     },
     {
       "repo": "firecrawl/firecrawl",
       "first": "2027-01-01",
-      "count": 1,
-      "best": 6,
-      "stars": 1192,
+      "count": 2,
+      "best": 3,
+      "stars": 912,
       "category": "後端",
       "tech": "TypeScript／網頁資料擷取",
       "why": "將網頁轉成 Markdown，減少知識庫匯入不同網站時逐站處理版面的工作。",
-      "last": "2027-01-01",
-      "rank": 6
+      "last": "2027-01-02",
+      "rank": 3
     },
     {
       "repo": "hatchet-dev/hatchet",
@@ -941,13 +941,73 @@
     {
       "repo": "physicsdolphin/nv-uefi-unlocker",
       "first": "2027-01-01",
-      "count": 1,
-      "best": 10,
-      "stars": 1777,
+      "count": 2,
+      "best": 1,
+      "stars": 1568,
       "category": "基礎設施",
       "tech": "Rust／NVIDIA GPU 與 UEFI 研究",
       "why": "關注顯示驅動載入前的硬體設定，涉及開機穩定性與韌體安全風險，不建議在主力機嘗試。",
-      "last": "2027-01-01",
+      "last": "2027-01-02",
+      "rank": 1
+    },
+    {
+      "repo": "t8y2/motty",
+      "first": "2027-01-02",
+      "count": 1,
+      "best": 4,
+      "stars": 160,
+      "category": "開發工具",
+      "tech": "Go／遠端桌面與伺服器管理",
+      "why": "同一視窗整合 SSH、SFTP、VNC 和 RDP，支援原生桌面與 Docker 網頁版，減少維運時切換工具的次數。",
+      "last": "2027-01-02",
+      "rank": 4
+    },
+    {
+      "repo": "AlexsJones/llmfit",
+      "first": "2027-01-02",
+      "count": 1,
+      "best": 5,
+      "stars": 37,
+      "category": "AI 工具",
+      "tech": "Rust／本機模型硬體評估",
+      "why": "依可用記憶體、量化格式和上下文長度估算模型需求與生成速度，支援 Apple Silicon 統一記憶體。",
+      "last": "2027-01-02",
+      "rank": 5
+    },
+    {
+      "repo": "OpenBMB/MiniCPM-o",
+      "first": "2027-01-02",
+      "count": 1,
+      "best": 6,
+      "stars": 365,
+      "category": "AI 工具",
+      "tech": "Python／多模態即時互動",
+      "why": "5.5 版 API 讓模型說話時仍可接收畫面和語音，適合評估能即時回應插話的語音助理。",
+      "last": "2027-01-02",
+      "rank": 6
+    },
+    {
+      "repo": "google/osv-scanner",
+      "first": "2027-01-02",
+      "count": 1,
+      "best": 9,
+      "stars": 160,
+      "category": "資安",
+      "tech": "Go／軟體依賴安全檢查",
+      "why": "以 OSV 資料比對多種套件鎖定檔，讓不同語言的專案共用已知漏洞檢查流程。",
+      "last": "2027-01-02",
+      "rank": 9
+    },
+    {
+      "repo": "LadybirdBrowser/ladybird",
+      "first": "2027-01-02",
+      "count": 1,
+      "best": 10,
+      "stars": 168,
+      "category": "前端",
+      "tech": "Rust、LibWeb／獨立瀏覽器引擎",
+      "why": "自行實作網頁渲染引擎，為前端開發者提供另一種檢驗網頁標準相容性的環境。",
+      "last": "2027-01-02",
       "rank": 10
     }
   ],
